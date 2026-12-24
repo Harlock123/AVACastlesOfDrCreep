@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACastlesOfDrCreep's icon: a crenellated stone tower with an arched door and a glowing window, under a full
+       moon, and a bolt of lightning from a laboratory spark striking down beside it, on a night-sky tile. The source
+       of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the
+       same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1a5a"/>
+      <stop offset="1" stop-color="#08060f"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a90b0"/>
+      <stop offset="1" stop-color="#4e5372"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the moon -->
+  <circle cx="186" cy="62" r="34" fill="#ffe9a8" fill-opacity="0.18"/>
+  <circle cx="186" cy="62" r="24" fill="#fff4cc"/>
+  <!-- the tower: battlements, stone courses, a lit window and an arched door -->
+  <path d="M52 230 V92 H70 V72 H88 V92 H102 V72 H120 V92 H134 V72 H152 V92 H162 V230 Z" fill="url(#stone)" stroke="#08060f" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#3a3e58" stroke-width="3">
+    <path d="M54 124 H160 M54 156 H160"/>
+    <path d="M86 92 V124 M128 92 V124 M70 124 V156 M144 124 V156"/>
+  </g>
+  <rect x="98" y="102" width="18" height="30" rx="9" fill="#7aff9a"/>
+  <rect x="98" y="102" width="18" height="30" rx="9" fill="none" stroke="#08060f" stroke-width="3"/>
+  <path d="M82 230 V196 A25 25 0 0 1 132 196 V230 Z" fill="#140c24" stroke="#08060f" stroke-width="4"/>
+  <path d="M107 172 V230" stroke="#2a2040" stroke-width="3"/>
+  <!-- the lightning -->
+  <path d="M214 96 L180 152 L200 152 L168 222 L226 138 L204 138 L230 96 Z" fill="#ffd23a" stroke="#08060f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M220 104 L194 146 L210 146" fill="none" stroke="#fffbe0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#7a6ab8" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
